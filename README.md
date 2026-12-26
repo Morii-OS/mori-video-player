@@ -2,7 +2,8 @@
 
 The video player of the Mori desktop: local files and network streams through libmpv, with subtitles, folder playlists, resume, seek-bar previews and overlay controls that hide while the video plays.
 
-<img src="screenshots/video-player.png" alt="Video Player" width="913">
+No screenshot yet. `video-player.png` came with the repository from the upstream project, and the window title reads "Cutefish". It is kept as an engineering reference, not as a picture of Mori OS.
+Mori's own captures come once the Mori session boots - see [screenshots/README.md](screenshots/README.md).
 
 ## Dependencies
 
@@ -59,3 +60,7 @@ for how the pieces fit.
 integration, the reusable workflows in
 [`Morii-OS/.github`](https://github.com/Morii-OS/.github), against Mori sources on
 every push and pull request.
+
+**Status.** Mori CI builds it and runs its 58 tests on every push and pull request. Mori publishes no download yet - no APT repository, no signing key of its own, no ISO to install from - so the way to use it is to build it from source.
+
+**Contributing.** [How to send a change](https://github.com/Morii-OS/.github/blob/main/CONTRIBUTING.md) - [build guide](https://github.com/Morii-OS/mori-os/blob/main/docs/building.md) - [where to ask](https://github.com/Morii-OS/.github/blob/main/SUPPORT.md)
